@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Local config / secrets
+.env
+*.local
+.modlens/
+.qwen-mm-plugins/
+
+# Novel workspace outputs (created by user, not committed)
+novels/
+*.docx
+*.epub
